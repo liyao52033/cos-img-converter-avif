@@ -1,0 +1,9 @@
+.idea
+*.iml
+out
+gen
+dist
+build/
+mcp_config.json
+src/cos_img_converter_avif.egg-info/
+.venv/
